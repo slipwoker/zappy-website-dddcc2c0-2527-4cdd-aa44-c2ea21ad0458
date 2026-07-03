@@ -2,13 +2,13 @@
 
 An online store specializing in cat products, catering to cat owners who are looking to purchase supplies, accessories, and essentials for their feline companions. The store focuses on e-commerce with a product catalog aimed at cat lovers.
 
-Source: https://-dddcc2c0.zappy5.app
+Source: https://example.com
 
 ---
 
 ## גלו את כל ציוד לחתולים שתצטרכו — עולם החתול
 
-URL: https://-dddcc2c0.zappy5.app
+URL: https://example.com
 Description: חנות אונליין מובילה למוצרי חתול: אוכל לחתולים, חול לחתולים בזול, מתקני גירוד, חטיפים וצעצועים. הצטרפו לאלפי לקוחות מרוצים והעניקו לחתול שלכם את הטוב ביותר!
 
 גלו את כל ציוד לחתולים שתצטרכו — עולם החתול
@@ -614,7 +614,7 @@ Description: חנות אונליין מובילה למוצרי חתול: אוכ�
 
 ## הסיפור מאחורי האהבה לחתול שלכם — עולם החתול
 
-URL: https://-dddcc2c0.zappy5.app/about
+URL: https://example.com/about
 Description: הכירו את עולם החתול: חנות אונליין שנולדה מאהבה אמיתית לחתולים. אנו בוחרים בקפידה ציוד לחתולים, אוכל איכותי וחול לחתולים בזול כדי לשפר את חיי החתול שלכם.
 
 הסיפור מאחורי האהבה לחתול שלכם — עולם החתול
@@ -958,7 +958,7 @@ Description: הכירו את עולם החתול: חנות אונליין שנו
 
 ## מדריך מעשיר לטיפוח החתול שלכם — עולם החתול
 
-URL: https://-dddcc2c0.zappy5.app/cat-care-guide
+URL: https://example.com/cat-care-guide
 Description: הורידו עכשיו את מדריך הטיפול בחתול: טיפים מקצועיים לבחירת אוכל לחתולים, שימוש בחול לחתולים, סידור מתקני גירוד ועוד. הפכו את חיי החתול לבריאים ומאושרים יותר!
 
 מדריך מעשיר לטיפוח החתול שלכם — עולם החתול
@@ -1357,7 +1357,7 @@ Description: הורידו עכשיו את מדריך הטיפול בחתול: ט
 
 ## פתרו כל שאלה על ציוד לחתולים — עולם החתול
 
-URL: https://-dddcc2c0.zappy5.app/faq
+URL: https://example.com/faq
 Description: שאלות נפוצות על קניית אוכל לחתולים, חול לחתולים בזול, משלוחים והחזרות. כל התשובות במקום אחד כדי שתוכלו לקנות בביטחון ולפנק את החתול שלכם בקלות!
 
 פתרו כל שאלה על ציוד לחתולים — עולם החתול
@@ -1712,7 +1712,7 @@ Description: שאלות נפוצות על קניית אוכל לחתולים, ח
 
 ## דברו איתנו על כל צורך של החתול — עולם החתול
 
-URL: https://-dddcc2c0.zappy5.app/contact
+URL: https://example.com/contact
 Description: צריכים עזרה בבחירת צעצועים לחתולים או חטיפים? צרו קשר עם צוות עולם החתול! אנחנו כאן לייעץ, להמליץ ולדאוג שתקבלו את המוצרים המושלמים לחתול שלכם.
 
 דברו איתנו על כל צורך של החתול — עולם החתול
@@ -2132,7 +2132,7 @@ Description: צריכים עזרה בבחירת צעצועים לחתולים א
 
 ## מוצרים
 
-URL: https://-dddcc2c0.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - עולם החתול
 
 מוצרים - עולם החתול
@@ -2395,7 +2395,7 @@ Description: המוצרים שלנו - עולם החתול
 
 ## עגלת קניות
 
-URL: https://-dddcc2c0.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - עולם החתול
@@ -2634,7 +2634,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://-dddcc2c0.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - עולם החתול
@@ -3059,7 +3059,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://-dddcc2c0.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - עולם החתול
@@ -3305,7 +3305,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://-dddcc2c0.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - עולם החתול
@@ -3706,7 +3706,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://-dddcc2c0.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - עולם החתול
@@ -3969,7 +3969,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://-dddcc2c0.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - עולם החתול
@@ -4261,7 +4261,7 @@ Description: מדיניות החזרת מוצרים - זכויותיכם להח�
 
 ## פרטי המוצר
 
-URL: https://-dddcc2c0.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - עולם החתול
 
 פרטי המוצר - עולם החתול
@@ -4502,7 +4502,7 @@ Description: פרטי המוצר - עולם החתול
 
 ## מוצרים
 
-URL: https://-dddcc2c0.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - עולם החתול
 
 מוצרים - עולם החתול
@@ -4767,7 +4767,7 @@ Description: מוצרים - עולם החתול
 
 ## מדיניות פרטיות
 
-URL: https://-dddcc2c0.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -5050,7 +5050,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-dddcc2c0.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -5342,7 +5342,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-dddcc2c0.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5653,7 +5653,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה - עולם החתול
 
-URL: https://-dddcc2c0.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: עולם החתול - תודה - עולם החתול
 
 תודה - עולם החתול
