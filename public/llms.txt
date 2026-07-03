@@ -1,0 +1,109 @@
+# עולם החתול — Generative Engine Optimization Map
+
+> An online store specializing in cat products, catering to cat owners who are looking to purchase supplies, accessories, and essentials for their feline companions. The store focuses on e-commerce with a product catalog aimed at cat lovers.
+
+---
+
+## Pages
+
+### בית
+https://-dddcc2c0.zappy5.app
+חנות אונליין מובילה למוצרי חתול: אוכל לחתולים, חול לחתולים בזול, מתקני גירוד, חטיפים וצעצועים. הצטרפו לאלפי לקוחות מרוצים והעניקו לחתול שלכם את הטוב ביותר!
+
+### אודות
+https://-dddcc2c0.zappy5.app/about
+הכירו את עולם החתול: חנות אונליין שנולדה מאהבה אמיתית לחתולים. אנו בוחרים בקפידה ציוד לחתולים, אוכל איכותי וחול לחתולים בזול כדי לשפר את חיי החתול שלכם.
+
+### מדריך לטיפול בחתול
+https://-dddcc2c0.zappy5.app/cat-care-guide
+הורידו עכשיו את מדריך הטיפול בחתול: טיפים מקצועיים לבחירת אוכל לחתולים, שימוש בחול לחתולים, סידור מתקני גירוד ועוד. הפכו את חיי החתול לבריאים ומאושרים יותר!
+
+### שאלות נפוצות
+https://-dddcc2c0.zappy5.app/faq
+שאלות נפוצות על קניית אוכל לחתולים, חול לחתולים בזול, משלוחים והחזרות. כל התשובות במקום אחד כדי שתוכלו לקנות בביטחון ולפנק את החתול שלכם בקלות!
+
+### צור קשר
+https://-dddcc2c0.zappy5.app/contact
+צריכים עזרה בבחירת צעצועים לחתולים או חטיפים? צרו קשר עם צוות עולם החתול! אנחנו כאן לייעץ, להמליץ ולדאוג שתקבלו את המוצרים המושלמים לחתול שלכם.
+
+### Products
+https://-dddcc2c0.zappy5.app/products
+המוצרים שלנו - עולם החתול
+
+### Cart
+https://-dddcc2c0.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://-dddcc2c0.zappy5.app/checkout
+תשלום
+
+### Login
+https://-dddcc2c0.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://-dddcc2c0.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://-dddcc2c0.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://-dddcc2c0.zappy5.app/product/:slug
+פרטי המוצר - עולם החתול
+
+### Category
+https://-dddcc2c0.zappy5.app/category/:slug
+מוצרים - עולם החתול
+
+### תודה - עולם החתול
+https://-dddcc2c0.zappy5.app/thank-you
+עולם החתול - תודה - עולם החתול
+
+## Legal & Policy
+
+### Privacy Policy
+https://-dddcc2c0.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-dddcc2c0.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-dddcc2c0.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About עולם החתול
+An online store specializing in cat products, catering to cat owners who are looking to purchase supplies, accessories, and essentials for their feline companions. The store focuses on e-commerce with a product catalog aimed at cat lovers.
+
+## Target Audience
+- בעלי חתולים
+- בעלי חתולים חדשים
+- מגדלי חתולים מקצועיים
+- מאכילי חתולים
+
+## Industry
+E-commerce
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-dddcc2c0.zappy5.app/sitemap.xml
+- Robots: https://-dddcc2c0.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-dddcc2c0.zappy5.app/llms-full.txt
+- Products (JSON): https://-dddcc2c0.zappy5.app/products.json
+- Products (Google Merchant RSS): https://-dddcc2c0.zappy5.app/product-feed.xml
